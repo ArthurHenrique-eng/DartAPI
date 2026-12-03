@@ -4,7 +4,7 @@ import 'package:dartapi/dartapi.dart';
 
 void main() {
   while (true) {
-    print('\n=== CalcDart API - Básico ===');
+    print('\nCalcDart API');
     print('1 - Somar');
     print('2 - Subtrair');
     print('3 - Multiplicar');
@@ -20,12 +20,12 @@ void main() {
     }
 
     if (opcao != '1' && opcao != '2' && opcao != '3' && opcao != '4') {
-      print('Opção inválida. Tente novamente.');
+      print('Está opção não existe. Tente novamente.');
       continue;
     }
 
-    final primeiroNumero = lerNumero('Digite o primeiro número: ');
-    final segundoNumero = lerNumero('Digite o segundo número: ');
+    final primeiroNumero = lerNumero('Digite o seu primeiro número: ');
+    final segundoNumero = lerNumero('Digite o seu segundo número: ');
 
     double resultado;
 
@@ -64,6 +64,6 @@ double lerNumero(String mensagem) {
       return numero;
     }
 
-    print('Digite um número válido.');
+    print('Digite um número cadastrado.');
   }
 }
